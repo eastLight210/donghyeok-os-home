@@ -45,3 +45,6 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: HTTP checks on the built Worker
+        run: npm run test:http
